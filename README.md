@@ -1,6 +1,6 @@
-# LineageOS for Moto Edge 70 / Moto X79 Air
+# LineageOS for Moto Edge 70 / Moto X70 Air
 
-Unofficial LineageOS releases for the Motorola Moto Edge 70 / Moto X79 Air
+Unofficial LineageOS releases for the Motorola Moto Edge 70 / Moto X70 Air
 (codename: `roadstr`).
 
 This project is not affiliated with Motorola or the LineageOS project.
@@ -22,7 +22,7 @@ part into the same directory and extract only the `.7z.001` file with 7-Zip.
 | --- | --- |
 | Version | LineageOS 23.2 UNOFFICIAL |
 | Release date | 2026-07-25 |
-| Device | Moto Edge 70 / Moto X79 Air (`roadstr`) |
+| Device | Moto Edge 70 / Moto X70 Air (`roadstr`) |
 | Android version | 16 |
 | Fastboot bundle SHA-256 | `ea8940068ab2c8cb3784d26926e844ffae1721a64595d00733d28af4110ea4fa` |
 
