@@ -12,19 +12,18 @@ Download release notes and checksums from the repository's
 single ZIP in the [SourceForge LineageOS download
 folder](https://sourceforge.net/projects/roadstr-custom-os/files/LineageOS/).
 
-## Current Build
+## Build Info
 
 | Field | Value |
 | --- | --- |
 | Version | LineageOS 23.2 UNOFFICIAL |
-| Release date | 2026-08-14 |
 | Device | Moto Edge 70 / Moto X70 Air (`roadstr`) |
 | Android version | 16 |
-| Stock firmware base | `XT2601-2_ROADSTR_RETEU_16_W1WRS36.39-25-2-1` |
+| Stock firmware base | Releases through 2026-08-15: `XT2601-2_ROADSTR_RETEU_16_W1WRS36.39-25-2-1`<br>Releases from 2026-09-06: `XT2601-2_ROADSTR_RETEU_16_W1WRS36.39-115-2` |
 
-The current release's complete fastboot bundle and checksum are available from
-the [SourceForge LineageOS download
-folder](https://sourceforge.net/projects/roadstr-custom-os/files/LineageOS/).
+The fastboot bundle includes the required base-firmware payloads and flashes
+them in the required order. There is no need to separately flash the matching
+stock Motorola firmware before installing a release.
 
 ## Installation
 
